@@ -1,0 +1,21 @@
+Fig. S9 (supp_connectivity_scaling.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:35 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: single panel  --  figures/figS09/supp_connectivity_scaling.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "$1/(M-1)$" | y "\chi^*"
+      objects{1}: text         "\chi^*"
+      objects{2}: text         "$1/(M-1)$"
+      objects{3}: text       
+      objects{4}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{5}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{6}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{7}: line       x[1x8] y[1x8]  "Stage 1"
+      objects{8}: line       x[1x8] y[1x8]  "Stage 2"
+      objects{9}: line       x[1x8] y[1x8]  "Benchmark"
+      objects{10}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{11}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{12}: scatter    x[1x8] y[1x8] c[1x3]
+

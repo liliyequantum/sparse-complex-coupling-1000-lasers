@@ -1,0 +1,43 @@
+# macOS / editor artifacts
+.DS_Store
+._*
+*.asv
+*.autosave
+~$*
+
+# run-time logs of the batch scripts
+log/
+error/
+log_*/
+error_*/
+slurm-*.out
+launcher.out
+
+# MATLAB parallel-pool job storage created by piga_sparse*.m
+*_local_cluster_jobs/
+
+# --------------------------------------------------------------------------
+# Simulated data: on Zenodo, not in this repository (see DATA_MANIFEST.md).
+# Download them from https://doi.org/10.5281/zenodo.18472237 and unzip them
+# into the repository root. Only the per-figure source data stay here.
+# --------------------------------------------------------------------------
+*.mat
+!figures/*/*_source_data.mat
+# small data pack of Figs. 1-3 (figures/make_main_figures.m)
+!figures/main_figures_data/main_figures_data.mat
+._*
+
+# scratch output that the plotting scripts write on every run
+my_plot.png
+myfigure.svg
+*.emf
+stage_1_2_connect_frac_scan/frac_scan_pro_plot/
+# temporary copies made by figures/run_figure_scripts.m (deleted after each run)
+tmp_make_*.m
+
+# redrawn copies written by the plotting scripts in figures/<fig>/
+*_redrawn.pdf
+*_redrawn.png
+
+# windows saved by figures/make_all_figures.m
+figures/redrawn/

@@ -1,0 +1,135 @@
+Fig. S10 (supp_kappa_chi_scaling.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 10:53 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a) M = 24, kappa = 0.5  --  SM/hub_scan/connect_scan_plot.m
+    with "^M = 100;" -> "M = 24;"
+    with "^rngw = 201;" -> "rngw = 1;"
+    with "^kappa =1;" -> "kappa = 0.5;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa$ = 0.5, $\kappa\,\chi^*$ = 0.38" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa$ = 0.5, $\kappa\,\chi^*$ = 0.38"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: line       x[1x1] y[1x1]
+      objects{6}: text         "$\langle S\rangle_{\max}$ = 0.92"
+  figures{2}: MATLAB figure 3
+    axes{1}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[24x24]
+
+runs{2}: (b) M = 24, kappa = 1  --  SM/hub_scan/connect_scan_plot.m
+    with "^M = 100;" -> "M = 24;"
+    with "^rngw = 201;" -> "rngw = 1;"
+    with "^kappa =1;" -> "kappa = 1;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa$ = 1.0, $\kappa\,\chi^*$ = 0.38" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa$ = 1.0, $\kappa\,\chi^*$ = 0.38"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: line       x[1x1] y[1x1]
+      objects{6}: text         "$\langle S\rangle_{\max}$ = 0.94"
+  figures{2}: MATLAB figure 3
+    axes{1}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[24x24]
+
+runs{3}: (c) M = 24, kappa = 1.5  --  SM/hub_scan/connect_scan_plot.m
+    with "^M = 100;" -> "M = 24;"
+    with "^rngw = 201;" -> "rngw = 1;"
+    with "^kappa =1;" -> "kappa = 1.5;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa$ = 1.5, $\kappa\,\chi^*$ = 0.44" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa$ = 1.5, $\kappa\,\chi^*$ = 0.44"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: line       x[1x1] y[1x1]
+      objects{6}: text         "$\langle S\rangle_{\max}$ = 0.91"
+  figures{2}: MATLAB figure 3
+    axes{1}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[24x24]
+
+runs{4}: (d) M = 1000, kappa = 0.5  --  SM/hub_scan/connect_scan_plot.m
+    with "^M = 100;" -> "M = 1000;"
+    with "^rngw = 201;" -> "rngw = 701;"
+    with "^kappa =1;" -> "kappa = 0.5;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa$ = 0.5, $\kappa\,\chi^*$ = 0.02" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa$ = 0.5, $\kappa\,\chi^*$ = 0.02"
+      objects{4}: line       x[1x61] y[1x61]
+      objects{5}: line       x[1x1] y[1x1]
+      objects{6}: text         "$\langle S\rangle_{\max}$ = 0.67"
+  figures{2}: MATLAB figure 3
+    axes{1}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[1000x1000]
+
+runs{5}: (e) M = 1000, kappa = 1  --  SM/hub_scan/connect_scan_plot.m
+    with "^M = 100;" -> "M = 1000;"
+    with "^rngw = 201;" -> "rngw = 701;"
+    with "^kappa =1;" -> "kappa = 1;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa$ = 1.0, $\kappa\,\chi^*$ = 0.02" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa$ = 1.0, $\kappa\,\chi^*$ = 0.02"
+      objects{4}: line       x[1x61] y[1x61]
+      objects{5}: line       x[1x1] y[1x1]
+      objects{6}: text         "$\langle S\rangle_{\max}$ = 0.58"
+  figures{2}: MATLAB figure 3
+    axes{1}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[1000x1000]
+
+runs{6}: (f) M = 1000, kappa = 1.5  --  SM/hub_scan/connect_scan_plot.m
+    with "^M = 100;" -> "M = 1000;"
+    with "^rngw = 201;" -> "rngw = 701;"
+    with "^kappa =1;" -> "kappa = 1.5;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa$ = 1.5, $\kappa\,\chi^*$ = 0.02" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa$ = 1.5, $\kappa\,\chi^*$ = 0.02"
+      objects{4}: line       x[1x61] y[1x61]
+      objects{5}: line       x[1x1] y[1x1]
+      objects{6}: text         "$\langle S\rangle_{\max}$ = 0.54"
+  figures{2}: MATLAB figure 3
+    axes{1}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[1000x1000]
+
+runs{7}: (g) kappa*chi* vs 1/(M-1)  --  SM/hub_scan/kappa_chi_star_vs_M_plot.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "$1/(M-1)$" | y "$\kappa\,\chi^*$"
+      objects{1}: text         "$\kappa\,\chi^*$"
+      objects{2}: text         "$1/(M-1)$"
+      objects{3}: text       
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x200] y[1x200]
+      objects{6}: line       x[1x6] y[1x6]
+

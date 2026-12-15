@@ -1,0 +1,195 @@
+Fig. 1 (fig1_overview_v2.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:33 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(c)  --  figures/fig1/plot_fig1_overview_v2.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "a" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text         "Frequency disorder"
+      objects{5}: text         "Hub seed"
+      objects{6}: text         "Random"
+      objects{7}: text         "rewiring"
+      objects{8}: text         "Genetic refinement"
+      objects{9}: text         "Tailored phases"
+      objects{10}: text         "Weight"
+      objects{11}: text         "tuning"
+      objects{12}: text         "(a)"
+      objects{13}: text         "Physics-informed protocol"
+      objects{14}: text         "(b)"
+      objects{15}: text         "(c)"
+    axes{2}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: image      x[1x2] y[1x2] c[1x200x3]
+      objects{6}: surface    x[2x400] y[2x400] z[2x400] c[2x400]
+    axes{3}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[100x100x3]
+    axes{4}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[100x100x3]
+    axes{5}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[100x100x3]
+    axes{6}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[100x100x3]
+    axes{7}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: patch      x[4x1] y[4x1] c[1x1x3]
+      objects{6}: rectangle  
+      objects{7}: line       x[1x2] y[1x2]
+      objects{8}: text         "$0.90$"
+      objects{9}: text         "$1$"
+      objects{10}: text         "Ceiling"
+      objects{11}: text         "Sync."
+    axes{8}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: patch      x[4x1] y[4x1] c[1x1x3]
+      objects{6}: rectangle  
+      objects{7}: line       x[1x2] y[1x2]
+      objects{8}: text         "$0.90$"
+      objects{9}: text         "$1$"
+      objects{10}: text         "Sync."
+    axes{9}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: scatter    x[1x100] y[1x100] c[100x1]
+      objects{5}: line       x[1x2] y[1x2]
+      objects{6}: text         "$0$"
+      objects{7}: text         "Laser No."
+      objects{8}: text         "Phase offset"
+    axes{10}: panel "" | title "" | x "" | y ""
+      objects{1}: text       
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: text       
+      objects{5}: patch      x[200x1] y[200x1] c[1x1x3]
+      objects{6}: patch      x[200x1] y[200x1] c[1x1x3]
+      objects{7}: line       x[1x2] y[1x2]
+      objects{8}: line       x[1x2] y[1x2]
+      objects{9}: line       x[1x2] y[1x2]
+      objects{10}: line       x[1x2] y[1x2]
+      objects{11}: line       x[1x2] y[1x2]
+      objects{12}: line       x[1x2] y[1x2]
+      objects{13}: line       x[1x2] y[1x2]
+      objects{14}: line       x[1x2] y[1x2]
+      objects{15}: line       x[1x2] y[1x2]
+      objects{16}: line       x[1x2] y[1x2]
+      objects{17}: line       x[1x2] y[1x2]
+      objects{18}: line       x[1x2] y[1x2]
+      objects{19}: line       x[1x2] y[1x2]
+      objects{20}: line       x[1x2] y[1x2]
+      objects{21}: line       x[1x2] y[1x2]
+      objects{22}: line       x[1x2] y[1x2]
+      objects{23}: line       x[1x2] y[1x2]
+      objects{24}: line       x[1x2] y[1x2]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x2] y[1x2]
+      objects{29}: line       x[1x2] y[1x2]
+      objects{30}: line       x[1x2] y[1x2]
+      objects{31}: line       x[1x2] y[1x2]
+      objects{32}: line       x[1x2] y[1x2]
+      objects{33}: line       x[1x2] y[1x2]
+      objects{34}: line       x[1x2] y[1x2]
+      objects{35}: line       x[1x2] y[1x2]
+      objects{36}: line       x[1x2] y[1x2]
+      objects{37}: line       x[1x2] y[1x2]
+      objects{38}: line       x[1x2] y[1x2]
+      objects{39}: line       x[1x2] y[1x2]
+      objects{40}: line       x[1x2] y[1x2]
+      objects{41}: line       x[1x2] y[1x2]
+      objects{42}: line       x[1x2] y[1x2]
+      objects{43}: line       x[1x2] y[1x2]
+      objects{44}: line       x[1x2] y[1x2]
+      objects{45}: line       x[1x2] y[1x2]
+      objects{46}: line       x[1x2] y[1x2]
+      objects{47}: line       x[1x2] y[1x2]
+      objects{48}: line       x[1x2] y[1x2]
+      objects{49}: line       x[1x2] y[1x2]
+      objects{50}: line       x[1x2] y[1x2]
+      objects{51}: line       x[1x2] y[1x2]
+      objects{52}: line       x[1x2] y[1x2]
+      objects{53}: line       x[1x2] y[1x2]
+      objects{54}: line       x[1x2] y[1x2]
+      objects{55}: line       x[1x2] y[1x2]
+      objects{56}: line       x[1x2] y[1x2]
+      objects{57}: line       x[1x2] y[1x2]
+      objects{58}: line       x[1x2] y[1x2]
+      objects{59}: line       x[1x2] y[1x2]
+      objects{60}: line       x[1x2] y[1x2]
+      objects{61}: line       x[1x2] y[1x2]
+      objects{62}: line       x[1x2] y[1x2]
+      objects{63}: line       x[1x2] y[1x2]
+      objects{64}: line       x[1x2] y[1x2]
+      objects{65}: line       x[1x2] y[1x2]
+      objects{66}: line       x[1x2] y[1x2]
+      objects{67}: line       x[1x2] y[1x2]
+      objects{68}: line       x[1x2] y[1x2]
+      objects{69}: line       x[1x2] y[1x2]
+      objects{70}: line       x[1x2] y[1x2]
+      objects{71}: line       x[1x2] y[1x2]
+      objects{72}: line       x[1x2] y[1x2]
+      objects{73}: line       x[1x2] y[1x2]
+      objects{74}: line       x[1x2] y[1x2]
+      objects{75}: line       x[1x2] y[1x2]
+      objects{76}: line       x[1x2] y[1x2]
+      objects{77}: line       x[1x2] y[1x2]
+      objects{78}: line       x[1x2] y[1x2]
+      objects{79}: line       x[1x2] y[1x2]
+      objects{80}: line       x[1x2] y[1x2]
+      objects{81}: line       x[1x2] y[1x2]
+      objects{82}: line       x[1x2] y[1x2]
+      objects{83}: line       x[1x2] y[1x2]
+      objects{84}: line       x[1x2] y[1x2]
+      objects{85}: line       x[1x2] y[1x2]
+      objects{86}: line       x[1x2] y[1x2]
+      objects{87}: line       x[1x2] y[1x2]
+      objects{88}: line       x[1x2] y[1x2]
+      objects{89}: line       x[1x2] y[1x2]
+      objects{90}: line       x[1x2] y[1x2]
+      objects{91}: line       x[1x2] y[1x2]
+      objects{92}: line       x[1x2] y[1x2]
+      objects{93}: line       x[1x2] y[1x2]
+      objects{94}: line       x[1x2] y[1x2]
+      objects{95}: line       x[1x2] y[1x2]
+      objects{96}: line       x[1x2] y[1x2]
+      objects{97}: line       x[1x2] y[1x2]
+      objects{98}: line       x[1x2] y[1x2]
+      objects{99}: line       x[1x2] y[1x2]
+      objects{100}: line       x[1x2] y[1x2]
+      objects{101}: line       x[1x2] y[1x2]
+      objects{102}: line       x[1x2] y[1x2]
+      objects{103}: line       x[1x2] y[1x2]
+      objects{104}: line       x[1x2] y[1x2]
+      objects{105}: line       x[1x2] y[1x2]
+      objects{106}: line       x[1x2] y[1x2]
+      objects{107}: line       x[1x2] y[1x2]
+      objects{108}: patch      x[3x1] y[3x1] c[1x1x3]
+      objects{109}: line       x[1x2] y[1x2]
+      objects{110}: patch      x[3x1] y[3x1] c[1x1x3]
+      objects{111}: text         "Phase transfer"
+

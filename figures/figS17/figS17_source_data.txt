@@ -1,0 +1,50 @@
+Fig. S17 (supp_degree.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:36 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: single panel  --  stage_3_piga_sparse/network_plot_1.m
+    with "^save\('network_plot\.mat','-v7\.3'\)" -> "% (cache network_plot.mat not rewritten by make_figS17)"
+    with "^exportgraphics\(h, 'my_plot\.emf'\);" -> "exportgraphics(h, 'my_plot.png', 'Resolution', 300);"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "" | y "$P(k)$"
+      objects{1}: text         "$P(k)$"
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: patch      x[40x1] y[40x1] c[1x1x3]
+      objects{5}: line       x[1x20] y[1x20]  "$M = 500$"
+      objects{6}: patch      x[46x1] y[46x1] c[1x1x3]
+      objects{7}: line       x[1x23] y[1x23]  "$M = 800$"
+      objects{8}: patch      x[44x1] y[44x1] c[1x1x3]
+      objects{9}: line       x[1x22] y[1x22]  "$M = 1000$"
+    axes{2}: panel "" | title "" | x "" | y "$P(k)$"
+      objects{1}: text         "$P(k)$"
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: patch      x[230x1] y[230x1] c[1x1x3]
+      objects{5}: line       x[1x115] y[1x115]  "$M = 500$"
+      objects{6}: patch      x[308x1] y[308x1] c[1x1x3]
+      objects{7}: line       x[1x154] y[1x154]  "$M = 800$"
+      objects{8}: patch      x[342x1] y[342x1] c[1x1x3]
+      objects{9}: line       x[1x171] y[1x171]  "$M = 1000$"
+    axes{3}: panel "" | title "" | x "" | y "$P(k)$"
+      objects{1}: text         "$P(k)$"
+      objects{2}: text       
+      objects{3}: text       
+      objects{4}: patch      x[114x1] y[114x1] c[1x1x3]
+      objects{5}: line       x[1x57] y[1x57]  "$M = 500$"
+      objects{6}: patch      x[134x1] y[134x1] c[1x1x3]
+      objects{7}: line       x[1x67] y[1x67]  "$M = 800$"
+      objects{8}: patch      x[150x1] y[150x1] c[1x1x3]
+      objects{9}: line       x[1x75] y[1x75]  "$M = 1000$"
+    axes{4}: panel "" | title "" | x "$k$" | y "$P(k)$"
+      objects{1}: text         "$P(k)$"
+      objects{2}: text         "$k$"
+      objects{3}: text       
+      objects{4}: patch      x[110x1] y[110x1] c[1x1x3]
+      objects{5}: line       x[1x55] y[1x55]  "$M = 500$"
+      objects{6}: patch      x[130x1] y[130x1] c[1x1x3]
+      objects{7}: line       x[1x65] y[1x65]  "$M = 800$"
+      objects{8}: patch      x[138x1] y[138x1] c[1x1x3]
+      objects{9}: line       x[1x69] y[1x69]  "$M = 1000$"
+

@@ -1,0 +1,311 @@
+Fig. S8 (supp_frac.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:34 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a) M = 500, rngw 501  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 500;"
+    with "^rngw = 703;" -> "rngw = 501;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{2}: (b) M = 500, rngw 502  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 500;"
+    with "^rngw = 703;" -> "rngw = 502;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{3}: (c) M = 500, rngw 503  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 500;"
+    with "^rngw = 703;" -> "rngw = 503;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{4}: (d) M = 800, rngw 601  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 800;"
+    with "^rngw = 703;" -> "rngw = 601;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{5}: (e) M = 800, rngw 602  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 800;"
+    with "^rngw = 703;" -> "rngw = 602;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{6}: (f) M = 800, rngw 603  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 800;"
+    with "^rngw = 703;" -> "rngw = 603;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{7}: (g) M = 1000, rngw 701  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 1000;"
+    with "^rngw = 703;" -> "rngw = 701;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{8}: (h) M = 1000, rngw 702  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 1000;"
+    with "^rngw = 703;" -> "rngw = 702;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+
+runs{9}: (i) M = 1000, rngw 703  --  stage_1_2_connect_frac_scan/fig2b_frac_scan_pro_plot.m
+    with "^M = 1000;" -> "M = 1000;"
+    with "^rngw = 703;" -> "rngw = 703;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+

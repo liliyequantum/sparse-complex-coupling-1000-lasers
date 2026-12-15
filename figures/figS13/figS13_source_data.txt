@@ -1,0 +1,71 @@
+Fig. S13 (supp_weighted_kappa_1.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 10:54 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(c) figures 2-4, (d)-(f) figure 5  --  SM/beyond_unit_binary_links/piga_weighted_convergence_plot.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$M = 100$, island GA on link weights, $K_{\mathrm{tot}} = 0.5\,K_{0}$" | x "generation" | y "best $\langle S\rangle$"
+      objects{1}: text         "best $\langle S\rangle$"
+      objects{2}: text         "generation"
+      objects{3}: text         "$M = 100$, island GA on link weights, $K_{\mathrm{tot}} = 0.5\,K_{0}$"
+      objects{4}: constantline value[1x1]
+      objects{5}: patch      x[2000x1] y[2000x1] c[1x1x3]
+      objects{6}: line       x[1x1000] y[1x1000]
+      objects{7}: line       x[1x1000] y[1x1000]
+      objects{8}: line       x[1x1000] y[1x1000]
+      objects{9}: line       x[1x1000] y[1x1000]  "$\kappa = 0.5$ (best: rng 3)"
+      objects{10}: constantline value[1x1]
+      objects{11}: patch      x[2000x1] y[2000x1] c[1x1x3]
+      objects{12}: line       x[1x1000] y[1x1000]
+      objects{13}: line       x[1x1000] y[1x1000]
+      objects{14}: line       x[1x1000] y[1x1000]
+      objects{15}: line       x[1x1000] y[1x1000]  "$\kappa = 1$ (best: rng 3)"
+      objects{16}: constantline value[1x1]
+      objects{17}: patch      x[2000x1] y[2000x1] c[1x1x3]
+      objects{18}: line       x[1x1000] y[1x1000]
+      objects{19}: line       x[1x1000] y[1x1000]
+      objects{20}: line       x[1x1000] y[1x1000]
+      objects{21}: line       x[1x1000] y[1x1000]  "$\kappa = 1.5$ (best: rng 3)"
+      objects{22}: line       x[1x1] y[1x1]  "binary best"
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "$\kappa = 0.5$" | x "$\rho = K_{\mathrm{tot}}/K_0$" | y "Best $\langle S\rangle$"
+      objects{1}: text         "Best $\langle S\rangle$"
+      objects{2}: text         "$\rho = K_{\mathrm{tot}}/K_0$"
+      objects{3}: text         "$\kappa = 0.5$"
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "Weighted best"
+      objects{6}: constantline value[1x1]  "Binary best at $K_0$"
+  figures{3}: MATLAB figure 3
+    axes{1}: panel "" | title "$\kappa = 1.0$" | x "$\rho = K_{\mathrm{tot}}/K_0$" | y "Best $\langle S\rangle$"
+      objects{1}: text         "Best $\langle S\rangle$"
+      objects{2}: text         "$\rho = K_{\mathrm{tot}}/K_0$"
+      objects{3}: text         "$\kappa = 1.0$"
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "Weighted best"
+      objects{6}: constantline value[1x1]  "Binary best at $K_0$"
+  figures{4}: MATLAB figure 4
+    axes{1}: panel "" | title "$\kappa = 1.5$" | x "$\rho = K_{\mathrm{tot}}/K_0$" | y "Best $\langle S\rangle$"
+      objects{1}: text         "Best $\langle S\rangle$"
+      objects{2}: text         "$\rho = K_{\mathrm{tot}}/K_0$"
+      objects{3}: text         "$\kappa = 1.5$"
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "Weighted best"
+      objects{6}: constantline value[1x1]  "Binary best at $K_0$"
+  figures{5}: MATLAB figure 5
+    axes{1}: panel "" | title "$\kappa = 0.5$, $\langle S\rangle = 0.94$" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 0.5$, $\langle S\rangle = 0.94$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+    axes{2}: panel "" | title "$\kappa = 1.0$, $\langle S\rangle = 0.95$" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 1.0$, $\langle S\rangle = 0.95$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+    axes{3}: panel "" | title "$\kappa = 1.5$, $\langle S\rangle = 0.94$" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 1.5$, $\langle S\rangle = 0.94$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+

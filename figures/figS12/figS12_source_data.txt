@@ -1,0 +1,42 @@
+Fig. S12 (supp_kappa_2.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 10:54 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(f)  --  SM/beyond_unit_binary_links/piga_binary_phase_pattern_plot.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa = 0.5$" | x "Laser index $p$" | y "$\psi_p$ (rad)"
+      objects{1}: text         "$\psi_p$ (rad)"
+      objects{2}: text         "Laser index $p$"
+      objects{3}: text         "$\kappa = 0.5$"
+      objects{4}: line       x[1x100] y[1x100]
+      objects{5}: constantline value[1x1]
+    axes{2}: panel "" | title "$\kappa = 1.0$" | x "Laser index $p$" | y ""
+      objects{1}: text       
+      objects{2}: text         "Laser index $p$"
+      objects{3}: text         "$\kappa = 1.0$"
+      objects{4}: line       x[1x100] y[1x100]
+      objects{5}: constantline value[1x1]
+    axes{3}: panel "" | title "$\kappa = 1.5$" | x "Laser index $p$" | y ""
+      objects{1}: text       
+      objects{2}: text         "Laser index $p$"
+      objects{3}: text         "$\kappa = 1.5$"
+      objects{4}: line       x[1x100] y[1x100]
+      objects{5}: constantline value[1x1]
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "$\kappa = 0.5$, $\langle S\rangle = 0.997$" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 0.5$, $\langle S\rangle = 0.997$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+    axes{2}: panel "" | title "$\kappa = 1.0$, $\langle S\rangle = 0.998$" | x "Laser No." | y ""
+      objects{1}: text       
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 1.0$, $\langle S\rangle = 0.998$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+    axes{3}: panel "" | title "$\kappa = 1.5$, $\langle S\rangle = 0.997$" | x "Laser No." | y ""
+      objects{1}: text       
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 1.5$, $\langle S\rangle = 0.997$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+

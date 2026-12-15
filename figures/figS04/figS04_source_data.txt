@@ -1,0 +1,81 @@
+Fig. S4 (supp_robust.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 10:52 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a) noise R_sp  --  SM/robust/plot_noise.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "$R_{sp}\,(ns^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$R_{sp}\,(ns^{-1})$"
+      objects{3}: text       
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "$M = 100$"
+      objects{6}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{7}: line       x[1x6] y[1x6]  "$M = 200$"
+      objects{8}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{9}: line       x[1x6] y[1x6]  "$M = 300$"
+      objects{10}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{11}: line       x[1x6] y[1x6]  "$M = 500$"
+      objects{12}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{13}: line       x[1x6] y[1x6]  "$M = 800$"
+      objects{14}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{15}: line       x[1x6] y[1x6]  "$M = 1000$"
+
+runs{2}: (b) frequency drift  --  SM/robust/plot_perb_frequency.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "$\sigma_{w}/\sigma_{\Delta}$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\sigma_{w}/\sigma_{\Delta}$"
+      objects{3}: text       
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "$M = 100$"
+      objects{6}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{7}: line       x[1x6] y[1x6]  "$M = 200$"
+      objects{8}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{9}: line       x[1x6] y[1x6]  "$M = 300$"
+      objects{10}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{11}: line       x[1x6] y[1x6]  "$M = 500$"
+      objects{12}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{13}: line       x[1x6] y[1x6]  "$M = 800$"
+      objects{14}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{15}: line       x[1x6] y[1x6]  "$M = 1000$"
+
+runs{3}: (c) flipped links  --  SM/robust/plot_flip_coupling.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "Frac. ($\%$)" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "Frac. ($\%$)"
+      objects{3}: text       
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "$M = 100$"
+      objects{6}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{7}: line       x[1x6] y[1x6]  "$M = 200$"
+      objects{8}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{9}: line       x[1x6] y[1x6]  "$M = 300$"
+      objects{10}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{11}: line       x[1x6] y[1x6]  "$M = 500$"
+      objects{12}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{13}: line       x[1x6] y[1x6]  "$M = 800$"
+      objects{14}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{15}: line       x[1x6] y[1x6]  "$M = 1000$"
+
+runs{4}: (d) coupling-phase errors  --  SM/robust/plot_perb_phase.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "" | x "$\sigma_\xi/\sigma_\theta$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\sigma_\xi/\sigma_\theta$"
+      objects{3}: text       
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]  "$M = 100$"
+      objects{6}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{7}: line       x[1x6] y[1x6]  "$M = 200$"
+      objects{8}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{9}: line       x[1x6] y[1x6]  "$M = 300$"
+      objects{10}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{11}: line       x[1x6] y[1x6]  "$M = 500$"
+      objects{12}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{13}: line       x[1x6] y[1x6]  "$M = 800$"
+      objects{14}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{15}: line       x[1x6] y[1x6]  "$M = 1000$"
+

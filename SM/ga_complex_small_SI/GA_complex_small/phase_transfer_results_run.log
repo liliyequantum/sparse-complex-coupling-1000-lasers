@@ -1,0 +1,142 @@
+
+########## diode  alpha=5  tau=3  rng=1 ##########
+Loaded ga_M_20_K_7.000_rng_1_warm.mat: 190 links, GA-recorded <S> = 0.9683
+Run 1: LK evolution with real K ...
+Elapsed time is 0.943183 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 1.72e-07 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.666612 seconds.
+---------------- diode rng=1 ----------------
+<S> GA-recorded (real K)          : 0.9683
+<S> real K (re-run)               : 0.9683   (ceiling 1.0000)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9998
+rms Delta on links (real run)     : 0.2594 rad, after transfer 0.0004 rad
+
+########## diode  alpha=5  tau=3  rng=2 ##########
+Loaded ga_M_20_K_7.000_rng_2_warm.mat: 190 links, GA-recorded <S> = 0.9666
+Run 1: LK evolution with real K ...
+Elapsed time is 0.828713 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 1.41e-06 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.557957 seconds.
+---------------- diode rng=2 ----------------
+<S> GA-recorded (real K)          : 0.9666
+<S> real K (re-run)               : 0.9666   (ceiling 1.0000)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9998
+rms Delta on links (real run)     : 0.2657 rad, after transfer 0.0004 rad
+
+########## diode  alpha=5  tau=3  rng=3 ##########
+Loaded ga_M_20_K_7.000_rng_3_warm.mat: 190 links, GA-recorded <S> = 0.9646
+Run 1: LK evolution with real K ...
+Elapsed time is 0.825273 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 4.02e-07 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.588840 seconds.
+---------------- diode rng=3 ----------------
+<S> GA-recorded (real K)          : 0.9646
+<S> real K (re-run)               : 0.9646   (ceiling 1.0000)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9998
+rms Delta on links (real run)     : 0.2742 rad, after transfer 0.0002 rad
+
+########## diode  alpha=5  tau=3  rng=4 ##########
+Loaded ga_M_20_K_7.000_rng_4_warm.mat: 190 links, GA-recorded <S> = 0.9698
+Run 1: LK evolution with real K ...
+Elapsed time is 0.797672 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 1.95e-06 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.549879 seconds.
+---------------- diode rng=4 ----------------
+<S> GA-recorded (real K)          : 0.9698
+<S> real K (re-run)               : 0.9698   (ceiling 1.0000)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9997
+rms Delta on links (real run)     : 0.2520 rad, after transfer 0.0001 rad
+
+########## diode  alpha=5  tau=3  rng=5 ##########
+Loaded ga_M_20_K_7.000_rng_5_warm.mat: 190 links, GA-recorded <S> = 0.9662
+Run 1: LK evolution with real K ...
+Elapsed time is 0.717561 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 1.83e-07 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.534466 seconds.
+---------------- diode rng=5 ----------------
+<S> GA-recorded (real K)          : 0.9662
+<S> real K (re-run)               : 0.9662   (ceiling 1.0000)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9999
+rms Delta on links (real run)     : 0.2681 rad, after transfer 0.0001 rad
+
+########## vcsel  alpha=2  tau=1  rng=1 ##########
+Loaded ga_M_20_K_10.000_rng_1_warm.mat: 189 links, GA-recorded <S> = 0.9581
+Run 1: LK evolution with real K ...
+Elapsed time is 0.474864 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 7.54e-12 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.460811 seconds.
+---------------- vcsel rng=1 ----------------
+<S> GA-recorded (real K)          : 0.9581
+<S> real K (re-run)               : 0.9581   (ceiling 0.9993)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9993
+rms Delta on links (real run)     : 0.2968 rad, after transfer 0.0000 rad
+
+########## vcsel  alpha=2  tau=1  rng=2 ##########
+Loaded ga_M_20_K_10.000_rng_2_warm.mat: 190 links, GA-recorded <S> = 0.9583
+Run 1: LK evolution with real K ...
+Elapsed time is 0.480191 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 1.07e-12 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.469044 seconds.
+---------------- vcsel rng=2 ----------------
+<S> GA-recorded (real K)          : 0.9583
+<S> real K (re-run)               : 0.9583   (ceiling 0.9993)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9993
+rms Delta on links (real run)     : 0.2950 rad, after transfer 0.0000 rad
+
+########## vcsel  alpha=2  tau=1  rng=3 ##########
+Loaded ga_M_20_K_10.000_rng_3_warm.mat: 188 links, GA-recorded <S> = 0.9576
+Run 1: LK evolution with real K ...
+Elapsed time is 0.594991 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 1.02e-08 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.540993 seconds.
+---------------- vcsel rng=3 ----------------
+<S> GA-recorded (real K)          : 0.9576
+<S> real K (re-run)               : 0.9576   (ceiling 0.9993)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9993
+rms Delta on links (real run)     : 0.2992 rad, after transfer 0.0001 rad
+
+########## vcsel  alpha=2  tau=1  rng=4 ##########
+Loaded ga_M_20_K_10.000_rng_4_warm.mat: 190 links, GA-recorded <S> = 0.9589
+Run 1: LK evolution with real K ...
+Elapsed time is 0.475672 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 4.42e-13 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.462448 seconds.
+---------------- vcsel rng=4 ----------------
+<S> GA-recorded (real K)          : 0.9589
+<S> real K (re-run)               : 0.9589   (ceiling 0.9994)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9994
+rms Delta on links (real run)     : 0.2940 rad, after transfer 0.0000 rad
+
+########## vcsel  alpha=2  tau=1  rng=5 ##########
+Loaded ga_M_20_K_10.000_rng_5_warm.mat: 189 links, GA-recorded <S> = 0.9587
+Run 1: LK evolution with real K ...
+Elapsed time is 0.466135 seconds.
+psi fit on links: 100.0000% of |Delta|^2 explained, rms residual 2.11e-13 rad
+Run 2: K.*exp(i(psi_q-psi_p)), init rotated by e^{-i psi_p} ...
+Elapsed time is 0.451820 seconds.
+---------------- vcsel rng=5 ----------------
+<S> GA-recorded (real K)          : 0.9587
+<S> real K (re-run)               : 0.9587   (ceiling 0.9994)
+<S> K.*e^{i(psi_q-psi_p)}, rot init: 0.9994
+rms Delta on links (real run)     : 0.2957 rad, after transfer 0.0000 rad
+
+===================== SUMMARY over seeds =====================
+diode  (alpha=5, tau=3):
+   <S> GA-recorded : 0.9671 +/- 0.0020
+   <S> real K      : 0.9671 +/- 0.0020
+   <S> transferred : 0.9998 +/- 0.0001
+vcsel  (alpha=2, tau=1):
+   <S> GA-recorded : 0.9583 +/- 0.0005
+   <S> real K      : 0.9583 +/- 0.0005
+   <S> transferred : 0.9993 +/- 0.0001
+==============================================================
+Data written to ./phase_transfer_results

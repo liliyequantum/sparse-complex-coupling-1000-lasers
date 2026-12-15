@@ -1,0 +1,63 @@
+Fig. S7 (supp_stage123.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:34 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(d)  --  figures/figS07/supp_stage123.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "a" | title "" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text       
+      objects{4}: line       x[1x2] y[1x2]
+      objects{5}: line       x[1x2] y[1x2]
+      objects{6}: text         "$\chi^{*}$"
+      objects{7}: text         "$\chi^{*}$"
+      objects{8}: line       x[1x16] y[1x16]  "Benchmark"
+      objects{9}: line       x[1x101] y[1x101]  "Stage 1"
+      objects{10}: line       x[1x19] y[1x19]  "Stage 2"
+      objects{11}: text         "(a)"
+    axes{2}: panel "b" | title "" | x "Rewiring Fraction (\%)" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "Rewiring Fraction (\%)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{5}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{6}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{7}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{8}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{9}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{10}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{11}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{12}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{13}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{14}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{15}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{16}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{17}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{18}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{19}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{20}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{21}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{22}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{23}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{24}: scatter    x[1x1000] y[1x1000] c[1x3]
+      objects{25}: line       x[1x2] y[1x2]
+      objects{26}: line       x[1x2] y[1x2]
+      objects{27}: line       x[1x2] y[1x2]
+      objects{28}: line       x[1x1] y[1x1]
+      objects{29}: text         "(b)"
+    axes{3}: panel "c" | title "" | x "Generation" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "Generation"
+      objects{3}: text       
+      objects{4}: line       x[1x499] y[1x499]  "Stage 3"
+      objects{5}: text         "(c)"
+    axes{4}: panel "d" | title "" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text       
+      objects{4}: scatter    x[1x11646] y[1x11646] c[1x3]
+      objects{5}: text         "$\chi \approx 1.17\,\%$"
+      objects{6}: text         "(d)"
+

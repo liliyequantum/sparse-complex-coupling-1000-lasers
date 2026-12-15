@@ -1,0 +1,260 @@
+Fig. S1 (supp_models.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 14:36 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(d) <S> vs kbar, four models  --  SM/ga_complex_small_SI/freq_prop_scan_fix_init_S1/plot_S1.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\alpha = $ 5, $\tau = $ 3 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 5, $\tau = $ 3 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "Diode"
+      objects{7}: text         "$(a)$"
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "$\alpha = $ 2, $\tau = $ 1 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 2, $\tau = $ 1 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "VCSELs"
+      objects{7}: text         "$(b)$"
+  figures{3}: MATLAB figure 3
+    axes{1}: panel "" | title "$\alpha = $ 0, $\tau = $ 0.1 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 0, $\tau = $ 0.1 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "VCSELs"
+      objects{7}: text         "$(c)$"
+  figures{4}: MATLAB figure 4
+    axes{1}: panel "" | title "$\alpha = $ 0, $\tau = $ 0 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 0, $\tau = $ 0 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "Kuramoto"
+      objects{7}: text         "$(d)$"
+  figures{5}: MATLAB figure 100
+    axes{1}: panel "" | title "$\alpha = $ 5, $\tau = $ 3 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 5, $\tau = $ 3 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "Diode"
+    axes{2}: panel "" | title "$\alpha = $ 2, $\tau = $ 1 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 2, $\tau = $ 1 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "VCSELs"
+    axes{3}: panel "" | title "$\alpha = $ 0, $\tau = $ 0.1 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 0, $\tau = $ 0.1 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "VCSELs"
+    axes{4}: panel "" | title "$\alpha = $ 0, $\tau = $ 0 $ns$" | x "$\bar{k}\ (\mathrm{ns}^{-1})$" | y "$\langle S \rangle$"
+      objects{1}: text         "$\langle S \rangle$"
+      objects{2}: text         "$\bar{k}\ (\mathrm{ns}^{-1})$"
+      objects{3}: text         "$\alpha = $ 0, $\tau = $ 0 $ns$"
+      objects{4}: line       x[1x201] y[1x201]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "Kuramoto"
+
+runs{2}: (e) diode, alpha = 5, tau = 3 ns, kbar = 7 (figure 6 = mean |K|)  --  SM/ga_complex_small_SI/GA_complex_small/plot_ga_results_real_matrix.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9683$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9683$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9666$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9666$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{3}: MATLAB figure 3
+    axes{1}: panel "" | title "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9646$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9646$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{4}: MATLAB figure 4
+    axes{1}: panel "" | title "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9698$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9698$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{5}: MATLAB figure 5
+    axes{1}: panel "" | title "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9662$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9662$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{6}: MATLAB figure 6
+    axes{1}: panel "" | title "" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{7}: MATLAB figure 7
+    axes{1}: panel "" | title "Std $|K_{pq}|$ ($\langle S \rangle = 0.9671 \pm 0.0020$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Std $|K_{pq}|$ ($\langle S \rangle = 0.9671 \pm 0.0020$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+
+runs{3}: (f) VCSEL, alpha = 2, tau = 1 ns, kbar = 10 (figure 6 = mean |K|)  --  SM/ga_complex_small_SI/GA_complex_small/plot_ga_results_real_matrix.m
+    with "^alpha = 5;" -> "alpha = 2;"
+    with "^tau = 3;" -> "tau = 1;"
+    with "^laser_type = 'diode';" -> "laser_type = 'vcsel';"
+    with "^target_K = 7;" -> "target_K = 10;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9581$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9581$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9583$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9583$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{3}: MATLAB figure 3
+    axes{1}: panel "" | title "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9576$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9576$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{4}: MATLAB figure 4
+    axes{1}: panel "" | title "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9589$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9589$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{5}: MATLAB figure 5
+    axes{1}: panel "" | title "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9587$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9587$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{6}: MATLAB figure 6
+    axes{1}: panel "" | title "" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{7}: MATLAB figure 7
+    axes{1}: panel "" | title "Std $|K_{pq}|$ ($\langle S \rangle = 0.9583 \pm 0.0005$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Std $|K_{pq}|$ ($\langle S \rangle = 0.9583 \pm 0.0005$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+
+runs{4}: (g) VCSEL, alpha = 0, tau = 0.1 ns, kbar = 20 (figure 6 = mean |K|)  --  SM/ga_complex_small_SI/GA_complex_small/plot_ga_results_real_matrix.m
+    with "^alpha = 5;" -> "alpha = 0;"
+    with "^tau = 3;" -> "tau = 0.1;"
+    with "^laser_type = 'diode';" -> "laser_type = 'vcsel';"
+    with "^target_K = 7;" -> "target_K = 20;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9498$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9498$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9515$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9515$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{3}: MATLAB figure 3
+    axes{1}: panel "" | title "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9507$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9507$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{4}: MATLAB figure 4
+    axes{1}: panel "" | title "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9510$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9510$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{5}: MATLAB figure 5
+    axes{1}: panel "" | title "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9508$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9508$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{6}: MATLAB figure 6
+    axes{1}: panel "" | title "" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{7}: MATLAB figure 7
+    axes{1}: panel "" | title "Std $|K_{pq}|$ ($\langle S \rangle = 0.9507 \pm 0.0006$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Std $|K_{pq}|$ ($\langle S \rangle = 0.9507 \pm 0.0006$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+
+runs{5}: (h) Kuramoto, kbar = 20 (figure 6 = mean |K|)  --  SM/ga_complex_small_SI/GA_complex_small/plot_ga_results_real_matrix.m
+    with "^alpha = 5;" -> "alpha = 0;"
+    with "^tau = 3;" -> "tau = 0;"
+    with "^laser_type = 'diode';" -> "laser_type = 'kuramoto';"
+    with "^target_K = 7;" -> "target_K = 20;"
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9756$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 1: $K_{pq}$ ($\langle S \rangle = 0.9756$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9758$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 2: $K_{pq}$ ($\langle S \rangle = 0.9758$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{3}: MATLAB figure 3
+    axes{1}: panel "" | title "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9755$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 3: $K_{pq}$ ($\langle S \rangle = 0.9755$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{4}: MATLAB figure 4
+    axes{1}: panel "" | title "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9757$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 4: $K_{pq}$ ($\langle S \rangle = 0.9757$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{5}: MATLAB figure 5
+    axes{1}: panel "" | title "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9760$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Seed 5: $K_{pq}$ ($\langle S \rangle = 0.9760$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{6}: MATLAB figure 6
+    axes{1}: panel "" | title "" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text       
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+  figures{7}: MATLAB figure 7
+    axes{1}: panel "" | title "Std $|K_{pq}|$ ($\langle S \rangle = 0.9757 \pm 0.0002$)" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "Std $|K_{pq}|$ ($\langle S \rangle = 0.9757 \pm 0.0002$)"
+      objects{4}: image      x[1x2] y[1x2] c[20x20]
+

@@ -1,0 +1,92 @@
+Fig. S11 (supp_kappa_1.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 10:54 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(c) Stage 1 and Stage 2, kappa = 0.5, 1, 1.5  --  SM/beyond_unit_binary_links/frac_connect_plot.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$\kappa = 0.5$, $\kappa\,\chi^* = 0.10$" | x "$\chi$" | y "$\langle S\rangle$"
+      objects{1}: text         "$\langle S\rangle$"
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa = 0.5$, $\kappa\,\chi^* = 0.10$"
+      objects{4}: line       x[1x61] y[1x61]
+      objects{5}: line       x[1x24] y[1x24]
+      objects{6}: constantline value[1x1]
+      objects{7}: line       x[1x1] y[1x1]
+      objects{8}: text         "$\langle S\rangle_{\max} = 0.94$"
+    axes{2}: panel "" | title "$\kappa = 1.0$, $\kappa\,\chi^* = 0.12$" | x "$\chi$" | y ""
+      objects{1}: text       
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa = 1.0$, $\kappa\,\chi^* = 0.12$"
+      objects{4}: line       x[1x61] y[1x61]  "Stage 1"
+      objects{5}: line       x[1x13] y[1x13]  "Stage 2"
+      objects{6}: constantline value[1x1]
+      objects{7}: line       x[1x1] y[1x1]
+      objects{8}: text         "$\langle S\rangle_{\max} = 0.90$"
+    axes{3}: panel "" | title "$\kappa = 1.5$, $\kappa\,\chi^* = 0.13$" | x "$\chi$" | y ""
+      objects{1}: text       
+      objects{2}: text         "$\chi$"
+      objects{3}: text         "$\kappa = 1.5$, $\kappa\,\chi^* = 0.13$"
+      objects{4}: line       x[1x61] y[1x61]
+      objects{5}: line       x[1x9] y[1x9]
+      objects{6}: constantline value[1x1]
+      objects{7}: line       x[1x1] y[1x1]
+      objects{8}: text         "$\langle S\rangle_{\max} = 0.87$"
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "a" | title "$\kappa = 0.5$, $\chi = 0.20$, $25\%$ rewired, $\langle S\rangle = 0.94$" | x "laser index $j$" | y "laser index $i$"
+      objects{1}: text         "laser index $i$"
+      objects{2}: text         "laser index $j$"
+      objects{3}: text         "$\kappa = 0.5$, $\chi = 0.20$, $25\%$ rewired, $\langle S\rangle = 0.94$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+      objects{5}: text         "(a)"
+    axes{2}: panel "b" | title "$\kappa = 1.0$, $\chi = 0.10$, $30\%$ rewired, $\langle S\rangle = 0.90$" | x "laser index $j$" | y ""
+      objects{1}: text       
+      objects{2}: text         "laser index $j$"
+      objects{3}: text         "$\kappa = 1.0$, $\chi = 0.10$, $30\%$ rewired, $\langle S\rangle = 0.90$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+      objects{5}: text         "(b)"
+    axes{3}: panel "c" | title "$\kappa = 1.5$, $\chi = 0.07$, $35\%$ rewired, $\langle S\rangle = 0.87$" | x "laser index $j$" | y ""
+      objects{1}: text       
+      objects{2}: text         "laser index $j$"
+      objects{3}: text         "$\kappa = 1.5$, $\chi = 0.07$, $35\%$ rewired, $\langle S\rangle = 0.87$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+      objects{5}: text         "(c)"
+
+runs{2}: (d)-(f) Stage-3 matrices  --  SM/beyond_unit_binary_links/piga_binary_convergence_plot.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "" | title "$M = 100$, island GA on binary couplings" | x "generation" | y "best $\langle S\rangle$"
+      objects{1}: text         "best $\langle S\rangle$"
+      objects{2}: text         "generation"
+      objects{3}: text         "$M = 100$, island GA on binary couplings"
+      objects{4}: patch      x[1000x1] y[1000x1] c[1x1x3]
+      objects{5}: line       x[1x500] y[1x500]
+      objects{6}: line       x[1x500] y[1x500]
+      objects{7}: line       x[1x500] y[1x500]
+      objects{8}: line       x[1x500] y[1x500]  "$\kappa = 0.5$ (best: rng 1)"
+      objects{9}: patch      x[1000x1] y[1000x1] c[1x1x3]
+      objects{10}: line       x[1x500] y[1x500]
+      objects{11}: line       x[1x500] y[1x500]
+      objects{12}: line       x[1x500] y[1x500]
+      objects{13}: line       x[1x500] y[1x500]  "$\kappa = 1$ (best: rng 3)"
+      objects{14}: patch      x[1000x1] y[1000x1] c[1x1x3]
+      objects{15}: line       x[1x500] y[1x500]
+      objects{16}: line       x[1x500] y[1x500]
+      objects{17}: line       x[1x500] y[1x500]
+      objects{18}: line       x[1x500] y[1x500]  "$\kappa = 1.5$ (best: rng 3)"
+  figures{2}: MATLAB figure 2
+    axes{1}: panel "" | title "$\kappa = 0.5$, $\chi = 0.20$, $\langle S\rangle = 0.96$" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 0.5$, $\chi = 0.20$, $\langle S\rangle = 0.96$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+    axes{2}: panel "" | title "$\kappa = 1.0$, $\chi = 0.11$, $\langle S\rangle = 0.96$" | x "Laser No." | y ""
+      objects{1}: text       
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 1.0$, $\chi = 0.11$, $\langle S\rangle = 0.96$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+    axes{3}: panel "" | title "$\kappa = 1.5$, $\chi = 0.08$, $\langle S\rangle = 0.96$" | x "Laser No." | y ""
+      objects{1}: text       
+      objects{2}: text         "Laser No."
+      objects{3}: text         "$\kappa = 1.5$, $\chi = 0.08$, $\langle S\rangle = 0.96$"
+      objects{4}: image      x[1x2] y[1x2] c[100x100]
+

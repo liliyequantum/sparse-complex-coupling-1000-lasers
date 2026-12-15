@@ -1,0 +1,30 @@
+Fig. S5 (supp_initial_phase_binary.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:34 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(b)  --  stage_4_phase_transfer/predicted_phase_random_init_plot_bin3.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "a" | title "(a)" | x "Realization" | y "$\bar{\omega}$ (rad/ns)"
+      objects{1}: text         "$\bar{\omega}$ (rad/ns)"
+      objects{2}: text         "Realization"
+      objects{3}: text         "(a)"
+      objects{4}: constantline value[1x1]
+      objects{5}: text         "$n=-1$"
+      objects{6}: constantline value[1x1]
+      objects{7}: text         "$n=0$"
+      objects{8}: constantline value[1x1]
+      objects{9}: text         "$n=1$"
+      objects{10}: constantline value[1x1]
+      objects{11}: text         "$n=2$"
+      objects{12}: line       x[1x20] y[1x20]
+    axes{2}: panel "b" | title "(b)" | x "Realization" | y "$1-\langle S\rangle$"
+      objects{1}: text         "$1-\langle S\rangle$"
+      objects{2}: text         "Realization"
+      objects{3}: text         "(b)"
+      objects{4}: line       x[1x20] y[1x20]  "real $K_{pq}$"
+      objects{5}: line       x[1x20] y[1x20]  "predicted, $\Delta_p$ only"
+      objects{6}: line       x[1x20] y[1x20]  "predicted, $\Delta_p$ and $\bar{\omega}$"
+      objects{7}: line       x[1x20] y[1x20]  "measured $\psi_p$"
+      objects{8}: line       x[1x20] y[1x20]  "measured $\psi_p$ of realization 1"
+

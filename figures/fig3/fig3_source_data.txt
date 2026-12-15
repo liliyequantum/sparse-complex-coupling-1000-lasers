@@ -1,0 +1,30 @@
+Fig. 3 (fig3_phase_transfer.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 14:31 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(c)  --  stage_3_weight_tuning_M1000/phase_transfer_weighted_plot.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "a" | title "" | x "Laser No." | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "Laser No."
+      objects{3}: text       
+      objects{4}: scatter    x[1x11646] y[1x11646] c[11646x1]
+      objects{5}: text         "(a)"
+      objects{6}: text         "$\theta_{pq}=\psi_q-\psi_p$ (rad)"
+    axes{2}: panel "b" | title "" | x "$\Delta_p$ (rad/ns)" | y "$\psi_p$ (rad)"
+      objects{1}: text         "$\psi_p$ (rad)"
+      objects{2}: text         "$\Delta_p$ (rad/ns)"
+      objects{3}: text       
+      objects{4}: scatter    x[1x1000] y[1x1000] c[1000x1]
+      objects{5}: line       x[1x2] y[1x2]
+      objects{6}: text         "(b)"
+    axes{3}: panel "c" | title "" | x "$t$ (ns)" | y "Laser No."
+      objects{1}: text         "Laser No."
+      objects{2}: text         "$t$ (ns)"
+      objects{3}: text       
+      objects{4}: image      x[1x2501] y[1x1000] c[1000x2501]
+      objects{5}: text         "(c)"
+      objects{6}: text         "$\langle S\rangle = 0.9961$"
+      objects{7}: text         "$\cos\Omega_p(t)$"
+

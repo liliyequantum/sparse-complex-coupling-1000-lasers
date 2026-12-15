@@ -1,0 +1,43 @@
+Fig. 2 (fig2_scaling_budget.pdf): plotted data recorded from the plotting scripts
+created 2026-12-15 11:33 with MATLAB 26.1.0.3312084 (R2026a) Update 4
+Load with S = load('<file>.mat'); S.runs{r}.figures{f}.axes{a}.objects{o}
+Each object holds the arrays exactly as drawn (x, y, z, c, ...).
+
+runs{1}: (a)-(c)  --  figures/fig2/fig2_scaling.m
+  figures{1}: MATLAB figure 1
+    axes{1}: panel "a" | title "" | x "$M$" | y "$\langle S \rangle^{*}$"
+      objects{1}: text         "$\langle S \rangle^{*}$"
+      objects{2}: text         "$M$"
+      objects{3}: text       
+      objects{4}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{5}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{6}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{7}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{8}: patch      x[16x1] y[16x1] c[1x1x3]
+      objects{9}: line       x[1x8] y[1x8]  "Stage 1"
+      objects{10}: line       x[1x8] y[1x8]  "Stage 2"
+      objects{11}: line       x[1x8] y[1x8]  "Stage 3"
+      objects{12}: line       x[1x8] y[1x8]  "Benchmark"
+      objects{13}: line       x[1x8] y[1x8]  "Stage 4"
+      objects{14}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{15}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{16}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{17}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{18}: scatter    x[1x8] y[1x8] c[1x3]
+      objects{19}: text         "(a)"
+    axes{2}: panel "b" | title "$M = 100$" | x "$\rho = K_{\mathrm{tot}}/K_0$" | y "Best $\langle S\rangle$"
+      objects{1}: text         "Best $\langle S\rangle$"
+      objects{2}: text         "$\rho = K_{\mathrm{tot}}/K_0$"
+      objects{3}: text         "$M = 100$"
+      objects{4}: patch      x[12x1] y[12x1] c[1x1x3]
+      objects{5}: line       x[1x6] y[1x6]
+      objects{6}: constantline value[1x1]
+      objects{7}: text         "(b)"
+    axes{3}: panel "c" | title "$M = 1000$" | x "$\rho = K_{\mathrm{tot}}/K_0$" | y ""
+      objects{1}: text       
+      objects{2}: text         "$\rho = K_{\mathrm{tot}}/K_0$"
+      objects{3}: text         "$M = 1000$"
+      objects{4}: line       x[1x6] y[1x6]
+      objects{5}: constantline value[1x1]
+      objects{6}: text         "(c)"
+

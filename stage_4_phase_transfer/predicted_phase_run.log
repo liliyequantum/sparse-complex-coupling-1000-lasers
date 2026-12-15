@@ -1,0 +1,174 @@
+
+===== case 1/12: bin_M24_rng1 =====
+  wbar = -6.6834 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1727 rad; kbar = 8.583, Kbar = 131.3
+  level lead: corr = 0.9654, rel rms err = 0.270, 1-Var(psi-pred) = 0.9976
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 0.951133 seconds.
+  <S> predicted(lead) = 0.9960   [measured phases 0.9990, real K 0.9671]
+  level full: corr = 0.9987, rel rms err = 0.063, 1-Var(psi-pred) = 0.9999
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 0.897761 seconds.
+  <S> predicted(full) = 0.9606   [measured phases 0.9990, real K 0.9671]
+
+===== case 2/12: bin_M100_rng201 =====
+  wbar = -6.6926 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1450 rad; kbar = 10.880, Kbar = 166.4
+  level lead: corr = 0.9603, rel rms err = 0.287, 1-Var(psi-pred) = 0.9968
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.374726 seconds.
+  <S> predicted(lead) = 0.9937   [measured phases 0.9972, real K 0.9595]
+  level full: corr = 0.9969, rel rms err = 0.089, 1-Var(psi-pred) = 0.9997
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.344984 seconds.
+  <S> predicted(full) = 0.9967   [measured phases 0.9972, real K 0.9595]
+
+===== case 3/12: bin_M100_kappa_0.5 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 1.861195 seconds.
+  <S> run 1 = 0.9606 (saved 0.9606), wbar = -2.5298 rad/ns
+  wbar = -2.5298 rad/ns, nearest ECM n = -1 at -2.5522 rad/ns; beta = 0.0672 rad; kbar = 9.940, Kbar = 152.1
+  level lead: corr = 0.9945, rel rms err = 0.107, 1-Var(psi-pred) = 0.9996
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.214094 seconds.
+  <S> predicted(lead) = 0.9975   [measured phases 0.9972, real K 0.9606]
+  level full: corr = 0.9994, rel rms err = 0.055, 1-Var(psi-pred) = 0.9999
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.211372 seconds.
+  <S> predicted(full) = 0.9978   [measured phases 0.9972, real K 0.9606]
+
+===== case 4/12: bin_M100_kappa_1 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 1.398504 seconds.
+  <S> run 1 = 0.9565 (saved 0.9565), wbar = -6.6911 rad/ns
+  wbar = -6.6911 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1497 rad; kbar = 10.680, Kbar = 163.4
+  level lead: corr = 0.9736, rel rms err = 0.228, 1-Var(psi-pred) = 0.9978
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.146323 seconds.
+  <S> predicted(lead) = 0.9957   [measured phases 0.9976, real K 0.9565]
+  level full: corr = 0.9968, rel rms err = 0.087, 1-Var(psi-pred) = 0.9997
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.156825 seconds.
+  <S> predicted(full) = 0.9975   [measured phases 0.9976, real K 0.9565]
+
+===== case 5/12: bin_M100_kappa_1.5 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 1.594949 seconds.
+  <S> run 1 = 0.9568 (saved 0.9568), wbar = -6.6961 rad/ns
+  wbar = -6.6961 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1348 rad; kbar = 11.610, Kbar = 177.6
+  level lead: corr = 0.9642, rel rms err = 0.268, 1-Var(psi-pred) = 0.9970
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.470086 seconds.
+  <S> predicted(lead) = 0.9942   [measured phases 0.9972, real K 0.9568]
+  level full: corr = 0.9968, rel rms err = 0.085, 1-Var(psi-pred) = 0.9997
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.454519 seconds.
+  <S> predicted(full) = 0.9971   [measured phases 0.9972, real K 0.9568]
+
+===== case 6/12: wt_M100_bfrac_0.6_kappa_0.5 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 0.934933 seconds.
+  <S> run 1 = 0.9434 (saved 0.9434), wbar = -0.4438 rad/ns
+  wbar = -0.4438 rad/ns, nearest ECM n = 0 at -0.4578 rad/ns; beta = 0.0420 rad; kbar = 5.964, Kbar = 91.2
+  level lead: corr = 0.9977, rel rms err = 0.082, 1-Var(psi-pred) = 0.9996
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 0.993607 seconds.
+  <S> predicted(lead) = 0.9994   [measured phases 0.9997, real K 0.9434]
+  level full: corr = 0.9987, rel rms err = 0.070, 1-Var(psi-pred) = 0.9997
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 0.996016 seconds.
+  <S> predicted(full) = 0.9994   [measured phases 0.9997, real K 0.9434]
+
+===== case 7/12: wt_M100_bfrac_0.6_kappa_1 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 0.932554 seconds.
+  <S> run 1 = 0.9506 (saved 0.9506), wbar = -0.4452 rad/ns
+  wbar = -0.4452 rad/ns, nearest ECM n = 0 at -0.4578 rad/ns; beta = 0.0379 rad; kbar = 6.408, Kbar = 98.0
+  level lead: corr = 0.9965, rel rms err = 0.090, 1-Var(psi-pred) = 0.9996
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 0.888814 seconds.
+  <S> predicted(lead) = 0.9993   [measured phases 0.9997, real K 0.9506]
+  level full: corr = 0.9983, rel rms err = 0.071, 1-Var(psi-pred) = 0.9997
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 0.893037 seconds.
+  <S> predicted(full) = 0.9995   [measured phases 0.9997, real K 0.9506]
+
+===== case 8/12: wt_M100_bfrac_0.6_kappa_1.5 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 0.965987 seconds.
+  <S> run 1 = 0.9398 (saved 0.9398), wbar = -2.5188 rad/ns
+  wbar = -2.5188 rad/ns, nearest ECM n = -1 at -2.5522 rad/ns; beta = 0.1001 rad; kbar = 6.966, Kbar = 106.6
+  level lead: corr = 0.9712, rel rms err = 0.241, 1-Var(psi-pred) = 0.9964
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 0.915545 seconds.
+  <S> predicted(lead) = 0.9958   [measured phases 0.9993, real K 0.9398]
+  level full: corr = 0.9935, rel rms err = 0.120, 1-Var(psi-pred) = 0.9991
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 0.906368 seconds.
+  <S> predicted(full) = 0.9985   [measured phases 0.9993, real K 0.9398]
+
+===== case 9/12: wt_M100_bfrac_1_kappa_0.5 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 1.217071 seconds.
+  <S> run 1 = 0.9625 (saved 0.9625), wbar = -2.5302 rad/ns
+  wbar = -2.5302 rad/ns, nearest ECM n = -1 at -2.5522 rad/ns; beta = 0.0661 rad; kbar = 9.940, Kbar = 152.1
+  level lead: corr = 0.9944, rel rms err = 0.106, 1-Var(psi-pred) = 0.9996
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.144150 seconds.
+  <S> predicted(lead) = 0.9976   [measured phases 0.9985, real K 0.9625]
+  level full: corr = 0.9995, rel rms err = 0.049, 1-Var(psi-pred) = 0.9999
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.125111 seconds.
+  <S> predicted(full) = 0.9984   [measured phases 0.9985, real K 0.9625]
+
+===== case 10/12: wt_M100_bfrac_1_kappa_1 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 1.226039 seconds.
+  <S> run 1 = 0.9599 (saved 0.9599), wbar = -6.6920 rad/ns
+  wbar = -6.6920 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1471 rad; kbar = 10.680, Kbar = 163.4
+  level lead: corr = 0.9722, rel rms err = 0.235, 1-Var(psi-pred) = 0.9978
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.071152 seconds.
+  <S> predicted(lead) = 0.9968   [measured phases 0.9989, real K 0.9599]
+  level full: corr = 0.9973, rel rms err = 0.078, 1-Var(psi-pred) = 0.9998
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.108576 seconds.
+  <S> predicted(full) = 0.9984   [measured phases 0.9989, real K 0.9599]
+
+===== case 11/12: wt_M100_bfrac_1_kappa_1.5 =====
+  run 1 (real K) for wbar ...
+Elapsed time is 1.511079 seconds.
+  <S> run 1 = 0.9580 (saved 0.9580), wbar = -6.6961 rad/ns
+  wbar = -6.6961 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1348 rad; kbar = 11.610, Kbar = 177.6
+  level lead: corr = 0.9638, rel rms err = 0.271, 1-Var(psi-pred) = 0.9970
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 1.346958 seconds.
+  <S> predicted(lead) = 0.9946   [measured phases 0.9975, real K 0.9580]
+  level full: corr = 0.9967, rel rms err = 0.086, 1-Var(psi-pred) = 0.9997
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 1.385393 seconds.
+  <S> predicted(full) = 0.9973   [measured phases 0.9975, real K 0.9580]
+
+===== case 12/12: bin_M1000_rng701 =====
+  wbar = -6.7008 rad/ns, nearest ECM n = -3 at -6.7410 rad/ns; beta = 0.1206 rad; kbar = 11.646, Kbar = 178.1
+  level lead: corr = 0.9730, rel rms err = 0.236, 1-Var(psi-pred) = 0.9966
+  run 3 (lead): LK with predicted Kc ...
+Elapsed time is 14.624715 seconds.
+  <S> predicted(lead) = 0.9922   [measured phases 0.9952, real K 0.9372]
+  level full: corr = 0.9983, rel rms err = 0.060, 1-Var(psi-pred) = 0.9998
+  run 3 (full): LK with predicted Kc ...
+Elapsed time is 14.141681 seconds.
+  <S> predicted(full) = 0.9952   [measured phases 0.9952, real K 0.9372]
+
+================= SUMMARY =================
+case                             M  kappa     wbar     beta |  S_real  S_meas   S_est |  c_lead  c_full err_ful |  S_pLead  S_pFull
+bin_M24_rng1                    24   1.00   -6.683    0.173 |  0.9671  0.9990  0.9667 |  0.9654  0.9987   0.063 |   0.9960   0.9606
+bin_M100_rng201                100   1.00   -6.693    0.145 |  0.9595  0.9972  0.9615 |  0.9603  0.9969   0.089 |   0.9937   0.9967
+bin_M100_kappa_0.5             100   0.50   -2.530    0.067 |  0.9606  0.9972  0.9617 |  0.9945  0.9994   0.055 |   0.9975   0.9978
+bin_M100_kappa_1               100   1.00   -6.691    0.150 |  0.9565  0.9976  0.9575 |  0.9736  0.9968   0.087 |   0.9957   0.9975
+bin_M100_kappa_1.5             100   1.50   -6.696    0.135 |  0.9568  0.9972  0.9579 |  0.9642  0.9968   0.085 |   0.9942   0.9971
+wt_M100_bfrac_0.6_kappa_0.5    100   0.50   -0.444    0.042 |  0.9434  0.9997  0.9419 |  0.9977  0.9987   0.070 |   0.9994   0.9994
+wt_M100_bfrac_0.6_kappa_1      100   1.00   -0.445    0.038 |  0.9506  0.9997  0.9494 |  0.9965  0.9983   0.071 |   0.9993   0.9995
+wt_M100_bfrac_0.6_kappa_1.5    100   1.50   -2.519    0.100 |  0.9398  0.9993  0.9385 |  0.9712  0.9935   0.120 |   0.9958   0.9985
+wt_M100_bfrac_1_kappa_0.5      100   0.50   -2.530    0.066 |  0.9625  0.9985  0.9626 |  0.9944  0.9995   0.049 |   0.9976   0.9984
+wt_M100_bfrac_1_kappa_1        100   1.00   -6.692    0.147 |  0.9599  0.9989  0.9598 |  0.9722  0.9973   0.078 |   0.9968   0.9984
+wt_M100_bfrac_1_kappa_1.5      100   1.50   -6.696    0.135 |  0.9580  0.9975  0.9591 |  0.9638  0.9967   0.086 |   0.9946   0.9973
+bin_M1000_rng701              1000   1.00   -6.701    0.121 |  0.9372  0.9952  0.9392 |  0.9730  0.9983   0.060 |   0.9922   0.9952
