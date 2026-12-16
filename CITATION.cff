@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper (preferred citation) and the code archive."
+type: software
+title: 'Code for "Sparse Complex Coupling Synchronizes 1000 Disordered Semiconductor Lasers"'
+authors:
+  - family-names: Ye
+    given-names: Li-Li
+    affiliation: Arizona State University
+    orcid: "https://orcid.org/0000-0002-1765-5463"
+version: "1.0"
+doi: 10.5281/zenodo.25259660
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/liliyequantum/sparse-complex-coupling-1000-lasers"
+keywords:
+  - semiconductor lasers
+  - synchronization
+  - laser arrays
+  - complex networks
+  - Lang-Kobayashi
+  - disorder
+preferred-citation:
+  type: article
+  title: "Sparse Complex Coupling Synchronizes 1000 Disordered Semiconductor Lasers"
+  authors:
+    - family-names: Ye
+      given-names: Li-Li
+    - family-names: Vigne
+      given-names: Nathan
+    - family-names: Cao
+      given-names: Hui
+    - family-names: Lai
+      given-names: Ying-Cheng
+  year: 2026
+references:
+  - type: data
+    title: 'Simulation data for "Sparse Complex Coupling Synchronizes 1000 Disordered Semiconductor Lasers"'
+    authors:
+      - family-names: Ye
+        given-names: Li-Li
+    version: "2.0"
+    doi: 10.5281/zenodo.25259709
+    year: 2026
