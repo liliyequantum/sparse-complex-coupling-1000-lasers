@@ -294,10 +294,13 @@ The same five optima per model are used for the phase transfer of Figs. S2, S3.
 ## Data
 
 * **Code:** <https://github.com/liliyequantum/sparse-complex-coupling-1000-lasers>
+* **Code archive:** Zenodo, <https://doi.org/10.5281/zenodo.25259660>
+  (release v1.0 of this repository).
 * **Data:** Zenodo, <https://doi.org/10.5281/zenodo.18472237>. This DOI always
-  resolves to the latest version of the record; the version for this paper
-  contains every folder listed in [`DATA_MANIFEST.md`](DATA_MANIFEST.md)
-  (807 `.mat` files, about 1.7 GB, CC-BY-4.0).
+  resolves to the latest version of the record; the version for this paper is
+  v2.0, <https://doi.org/10.5281/zenodo.25259709>, and contains every folder
+  listed in [`DATA_MANIFEST.md`](DATA_MANIFEST.md) (807 `.mat` files, about
+  1.7 GB, CC-BY-4.0).
 * **License:** code MIT ([`LICENSE.txt`](LICENSE.txt)); data CC-BY-4.0.
 
 Unzip the data into the repository root; the folder paths in the archive
@@ -306,3 +309,18 @@ match the paths in this repository. The plotted arrays of every figure
 this repository and need no other file. `.gitignore` keeps every other
 `.mat` file out of git, so the data folders can sit in a clone without being
 committed.
+
+---
+
+## Citation
+
+If you use this code or data, please cite the paper and the archives:
+
+* Li-Li Ye, Nathan Vigne, Hui Cao, and Ying-Cheng Lai, *Sparse Complex
+  Coupling Synchronizes 1000 Disordered Semiconductor Lasers* (2026).
+* Li-Li Ye, Code for "Sparse Complex Coupling Synchronizes 1000 Disordered
+  Semiconductor Lasers", Zenodo, v1.0 (2026),
+  <https://doi.org/10.5281/zenodo.25259660>.
+* Li-Li Ye, Simulation data for "Sparse Complex Coupling Synchronizes 1000
+  Disordered Semiconductor Lasers", Zenodo, v2.0 (2026),
+  <https://doi.org/10.5281/zenodo.25259709>.
